@@ -1,0 +1,7 @@
+{
+  "name": "archeage-chronicles",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 6708"
+  }
+}

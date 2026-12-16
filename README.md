@@ -30,10 +30,10 @@ On an iPhone or iPad, Safari only allows notifications for pages added to the ho
 ## Run locally
 
 ```sh
-python3 -m http.server 8000
+npm run dev
 ```
 
-Then open http://localhost:8000. Notifications work on `localhost` too, browsers treat it as a secure origin.
+Then open http://localhost:6708. Notifications work on `localhost` too, browsers treat it as a secure origin.
 
 ## Files
 
